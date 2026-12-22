@@ -23,9 +23,8 @@ public:
             completed++;
             for(auto neigh : adj[node]){
                 indegree[neigh]--;
-                if(indegree[neigh] == 0){
+                if(indegree[neigh] == 0)
                     q.push(neigh);
-                }
             }
         }
         return completed == numCourses;
