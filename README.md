@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/yuvrajnegii/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/yuvrajnegii/DSA/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
+| [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Two Pointers
 |  |
 | ------- |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/yuvrajnegii/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yuvrajnegii/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -443,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/yuvrajnegii/DSA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yuvrajnegii/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -572,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/yuvrajnegii/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/yuvrajnegii/DSA/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
+| [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
