@@ -13,7 +13,6 @@ public:
             int w = t[2];
             adj[u].push_back({v, w});
         }
-        
         while(!pq.empty()) {
             int d = pq.top().first;
             int node = pq.top().second;
