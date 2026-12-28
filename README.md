@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/yuvrajnegii/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/yuvrajnegii/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0743-network-delay-time](https://github.com/yuvrajnegii/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/yuvrajnegii/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/yuvrajnegii/DSA/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yuvrajnegii/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/yuvrajnegii/DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/yuvrajnegii/DSA/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/yuvrajnegii/DSA/tree/master/0322-coin-change) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/yuvrajnegii/DSA/tree/master/0877-stone-game) |
 ## Sliding Window
 |  |
@@ -429,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/yuvrajnegii/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/yuvrajnegii/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yuvrajnegii/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -449,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/yuvrajnegii/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/yuvrajnegii/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/yuvrajnegii/DSA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/yuvrajnegii/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -582,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/yuvrajnegii/DSA/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/yuvrajnegii/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/yuvrajnegii/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuvrajnegii/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
@@ -600,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/yuvrajnegii/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yuvrajnegii/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
